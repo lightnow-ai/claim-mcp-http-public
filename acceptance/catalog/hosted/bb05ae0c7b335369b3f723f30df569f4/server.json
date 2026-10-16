@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.lightnow-ai/claim-mcp-http-public-catalog-bb05ae0c7b335369b3f723f30df569f4",
+  "title": "LightNow public http catalog fixture",
+  "description": "Minimal public http MCP server for the catalog publisher acceptance journey.",
+  "version": "0.1.1",
+  "repository": {
+    "url": "https://github.com/lightnow-ai/claim-mcp-http-public",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp-auth-run-aec1a584d7f4d64d9fac9065845f499c.apitree.org/public/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://github.com/lightnow-ai.png",
+      "mimeType": "image/png"
+    }
+  ]
+}
